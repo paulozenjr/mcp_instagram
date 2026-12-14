@@ -1,0 +1,5 @@
+# Só serve as mídias; nada aqui é executado.
+Options -Indexes
+<FilesMatch "\.(?i:php\d?|phtml|phar|pl|py|cgi|sh|htaccess)$">
+    Require all denied
+</FilesMatch>
