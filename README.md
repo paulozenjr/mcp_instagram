@@ -154,3 +154,8 @@ php artisan test       # os testes simulam a Meta, não precisam de token
 Mais detalhes, estrutura do código e como gerar o pacote em **[docs/DESENVOLVIMENTO.md](docs/DESENVOLVIMENTO.md)**.
 
 Contribuições são bem-vindas: abra uma issue ou um pull request.
+
+## Licença
+
+[MIT](LICENSE): pode usar, copiar, modificar e distribuir, inclusive em projetos comerciais, desde que mantenha
+o aviso de copyright e a licença. O software vem sem garantia.
